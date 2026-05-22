@@ -1,0 +1,20 @@
+<launch>
+  <set_env
+    name="GZ_SIM_RESOURCE_PATH"
+    value="/home/tangsh/vtol_gudiance/sim_world/drones:/home/tangsh/vtol_gudiance/sim_world" />
+  <set_env
+    name="SDF_PATH"
+    value="/home/tangsh/vtol_gudiance/sim_world/drones" />
+  <executable
+    cmd="gz sim -r /home/tangsh/vtol_gudiance/sim_world/world_dynamic_gudiance/world_dynamic_map.sdf"
+    output="screen" />
+  <executable
+    cmd="bash -lc 'cd /home/tangsh/PX4-Autopilot &amp;&amp; PX4_GZ_STANDALONE=1 PX4_SYS_AUTOSTART=4018 PX4_GZ_WORLD=world_dynamic_gudiance PX4_GZ_MODEL_NAME=px4_quadtailsitter_front_cam ./build/px4_sitl_default/bin/px4'"
+    output="screen" />
+  <executable
+    cmd="python3 /home/tangsh/vtol_gudiance/sim_world/world_dynamic_gudiance/dynamic_target_controller.py /home/tangsh/vtol_gudiance/sim_world/world_dynamic_gudiance/dynamic_params.cfg"
+    output="screen" />
+  <executable
+    cmd="ros2 run ros_gz_bridge parameter_bridge /world/world_dynamic_gudiance/model/px4_quadtailsitter_front_cam/link/front_camera_link/sensor/front_camera/image@sensor_msgs/msg/Image[gz.msgs.Image --ros-args -r /world/world_dynamic_gudiance/model/px4_quadtailsitter_front_cam/link/front_camera_link/sensor/front_camera/image:=/camera_raw"
+    output="screen" />
+</launch>

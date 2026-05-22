@@ -36,13 +36,14 @@
     </spherical_coordinates>
     <model name='terrain_ground'>
       <static>true</static>
-      <pose>0 0 -0.01 0 0 0</pose>
+      <pose>0 0 0 0 0 0</pose>
       <link name='ground_link'>
         <collision name='ground_collision'>
           <geometry>
-            <box>
-              <size>220 180 0.02</size>
-            </box>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>220 180</size>
+            </plane>
           </geometry>
           <surface>
             <friction>
@@ -54,14 +55,22 @@
         </collision>
         <visual name='ground_visual'>
           <geometry>
-            <box>
-              <size>220 180 0.02</size>
-            </box>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>220 180</size>
+            </plane>
           </geometry>
           <material>
-            <ambient>0.25 0.379999995 0.219999999 1</ambient>
-            <diffuse>0.300000012 0.479999989 0.270000011 1</diffuse>
-            <specular>0.0199999996 0.0199999996 0.0199999996 1</specular>
+            <ambient>0.72 0.72 0.72 1</ambient>
+            <diffuse>0.82 0.82 0.82 1</diffuse>
+            <specular>0.03 0.03 0.03 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>file:///home/tangsh/vtol_gudiance/sim_world/world_static_gudiance/materials/textures/real_ground.png</albedo_map>
+                <roughness>0.95</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
           </material>
         </visual>
         <pose>0 0 0 0 0 0</pose>
