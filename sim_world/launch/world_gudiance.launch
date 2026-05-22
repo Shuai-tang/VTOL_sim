@@ -1,0 +1,14 @@
+<launch>
+  <set_env
+    name="GZ_SIM_RESOURCE_PATH"
+    value="/home/tangsh/vtol_gudiance/sim_world/drones:/home/tangsh/vtol_gudiance/sim_world" />
+  <set_env
+    name="SDF_PATH"
+    value="/home/tangsh/vtol_gudiance/sim_world/drones" />
+  <executable
+    cmd="gz sim -r /home/tangsh/vtol_gudiance/sim_world/world_gudiance/world_map1.sdf"
+    output="screen" />
+  <executable
+    cmd="bash -lc 'cd /home/tangsh/PX4-Autopilot &amp;&amp; PX4_GZ_STANDALONE=1 PX4_SYS_AUTOSTART=4018 PX4_GZ_WORLD=world_gudiance PX4_GZ_MODEL_NAME=px4_quadtailsitter_front_cam ./build/px4_sitl_default/bin/px4'"
+    output="screen" />
+</launch>
