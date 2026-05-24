@@ -49,7 +49,8 @@ protected:
     rclcpp::Client<mavros_msgs::srv::CommandVtolTransition>::SharedPtr vtol_transition_client_; // VTOL切换
 
     perception_pub::msg::PerceptionPub perception_;           // 感知
-    geometry_msgs::msg::PoseStamped local_position_;          // 本地位置
+    geometry_msgs::msg::PoseStamped local_position_;          // 纯位置控制
+    mavros_msgs::msg::PositionTarget position_target_;        // 混合控制
     mavros_msgs::msg::State state_;                           // 状态
     mavros_msgs::msg::ExtendedState transition_state_;        // VTOL状态
     geometry_msgs::msg::PoseStamped waypoint_;                // 航路点
