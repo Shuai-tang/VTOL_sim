@@ -1,0 +1,2 @@
+/usr/bin/ar qc libflight_base.a CMakeFiles/flight_base.dir/src/flightBase.cpp.o
+/usr/bin/ranlib libflight_base.a

@@ -104,11 +104,15 @@ def main() -> int:
         flush=True,
     )
 
-    while True:
-        elapsed = time.monotonic() - start_time
-        z = config["z_initial"] + config["initial_speed"] * elapsed + 0.5 * config["acceleration"] * elapsed * elapsed
-        set_target_pose(config, z)
-        time.sleep(dt)
+    try:
+        while True:
+            elapsed = time.monotonic() - start_time
+            z = config["z_initial"] + config["initial_speed"] * elapsed + 0.5 * config["acceleration"] * elapsed * elapsed
+            set_target_pose(config, z)
+            time.sleep(dt)
+    except KeyboardInterrupt:
+        print("[dynamic_target] stopped", flush=True)
+        return 0
 
 
 if __name__ == "__main__":

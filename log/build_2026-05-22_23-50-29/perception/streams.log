@@ -1,0 +1,27 @@
+[0.007s] Invoking command in '/home/tangsh/vtol_gudiance/build/perception': CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/vtol_gudiance/install/perception:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+[0.050s] [ 50%] Building CXX object CMakeFiles/perception_node.dir/src/preception.cpp.o
+[3.131s] [100%] Linking CXX executable perception_node
+[3.273s] [100%] Built target perception_node
+[3.281s] Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/vtol_gudiance/install/perception:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+[3.282s] Invoking command in '/home/tangsh/vtol_gudiance/build/perception': CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/vtol_gudiance/install/perception:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception
+[3.287s] -- Install configuration: ""
+[3.287s] -- Installing: /home/tangsh/vtol_gudiance/install/perception/lib/perception/perception_node
+[3.289s] -- Set runtime path of "/home/tangsh/vtol_gudiance/install/perception/lib/perception/perception_node" to ""
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/include
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/include/perception.h
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/package_run_dependencies/perception
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/parent_prefix_path/perception
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/ament_prefix_path.sh
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/ament_prefix_path.dsv
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/path.sh
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/path.dsv
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.bash
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.sh
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.zsh
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.dsv
+[3.289s] -- Installing: /home/tangsh/vtol_gudiance/install/perception/share/perception/package.dsv
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/packages/perception
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/cmake/perceptionConfig.cmake
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/cmake/perceptionConfig-version.cmake
+[3.289s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/package.xml
+[3.290s] Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/vtol_gudiance/install/perception:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception

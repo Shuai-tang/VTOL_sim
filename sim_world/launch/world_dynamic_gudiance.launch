@@ -11,6 +11,9 @@
   <executable
     cmd="bash -lc 'cd /home/tangsh/PX4-Autopilot &amp;&amp; PX4_GZ_STANDALONE=1 PX4_SYS_AUTOSTART=4018 PX4_GZ_WORLD=world_dynamic_gudiance PX4_GZ_MODEL_NAME=px4_quadtailsitter_front_cam ./build/px4_sitl_default/bin/px4'"
     output="screen" />
+  <include file="$(find-pkg-share mavros)/launch/px4.launch">
+    <arg name="fcu_url" value="udp://:14540@127.0.0.1:14557" />
+  </include>
   <executable
     cmd="python3 /home/tangsh/vtol_gudiance/sim_world/world_dynamic_gudiance/dynamic_target_controller.py /home/tangsh/vtol_gudiance/sim_world/world_dynamic_gudiance/dynamic_params.cfg"
     output="screen" />

@@ -1,0 +1,40 @@
+Consolidate compiler generated dependencies of target flight_base
+[ 50%] Built target waypoint_publisher
+[ 75%] Building CXX object CMakeFiles/flight_base.dir/src/flightBase.cpp.o
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp: In member function ‘void FlightBase::registerPub()’:
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:19:11: error: ‘class FlightBase’ has no member named ‘state_pub_’; did you mean ‘state_sub_’?
+   19 |     this->state_pub_ = this->create_publisher<mavros_msgs::msg::State>(this->ns_ + "/state", 10);
+      |           ^~~~~~~~~~
+      |           state_sub_
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:22:11: error: ‘class FlightBase’ has no member named ‘perception_pub_’; did you mean ‘perception_sub_’?
+   22 |     this->perception_pub_ = this->create_publisher<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10);
+      |           ^~~~~~~~~~~~~~~
+      |           perception_sub_
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp: In member function ‘void FlightBase::registerCallback()’:
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:27:145: error: ‘perceptionCallback’ is not a member of ‘FlightBase’
+   27 |     this->perception_sub_ = this->create_subscription<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10, std::bind(&FlightBase::perceptionCallback, this, _1));
+      |                                                                                                                                                 ^~~~~~~~~~~~~~~~~~
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:27:171: error: ‘_1’ was not declared in this scope; did you mean ‘std::placeholders::_1’?
+   27 |     this->perception_sub_ = this->create_subscription<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10, std::bind(&FlightBase::perceptionCallback, this, _1));
+      |                                                                                                                                                                           ^~
+      |                                                                                                                                                                           std::placeholders::_1
+In file included from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/tangsh/vtol_gudiance/src/flight_base/src/../include/filghtBase.h:4,
+                 from /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:1:
+/usr/include/c++/11/functional:225:34: note: ‘std::placeholders::_1’ declared here
+  225 |     extern const _Placeholder<1> _1;
+      |                                  ^~
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:28:150: error: ‘localPositionCallback’ is not a member of ‘FlightBase’
+   28 |     this->local_position_sub_ = this->create_subscription<geometry_msgs::msg::PoseStamped>(this->ns_ + "/local_position", 10, std::bind(&FlightBase::localPositionCallback, this, _1));
+      |                                                                                                                                                      ^~~~~~~~~~~~~~~~~~~~~
+/home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:29:124: error: ‘stateCallback’ is not a member of ‘FlightBase’
+   29 |     this->state_sub_ = this->create_subscription<mavros_msgs::msg::State>(this->ns_ + "/state", 10, std::bind(&FlightBase::stateCallback, this, _1));
+      |                                                                                                                            ^~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/flight_base.dir/build.make:76：CMakeFiles/flight_base.dir/src/flightBase.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/flight_base.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

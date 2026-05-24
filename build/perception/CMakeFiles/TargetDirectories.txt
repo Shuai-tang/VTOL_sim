@@ -1,0 +1,10 @@
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/uninstall.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/perception_uninstall.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/perception_node.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/test.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/edit_cache.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/rebuild_cache.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/list_install_components.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/install.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/install/local.dir
+/home/tangsh/vtol_gudiance/build/perception/CMakeFiles/install/strip.dir

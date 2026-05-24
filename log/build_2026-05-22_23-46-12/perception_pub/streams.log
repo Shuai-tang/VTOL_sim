@@ -1,0 +1,144 @@
+[0.007s] Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+[0.043s] [  3%] Built target perception_pub__cpp
+[0.044s] [ 12%] Built target perception_pub__rosidl_generator_c
+[0.050s] [ 12%] Built target ament_cmake_python_copy_perception_pub
+[0.060s] [ 35%] Built target perception_pub__rosidl_typesupport_fastrtps_cpp
+[0.060s] [ 35%] Built target perception_pub__rosidl_typesupport_cpp
+[0.060s] [ 51%] Built target perception_pub__rosidl_typesupport_c
+[0.060s] [ 51%] Built target perception_pub__rosidl_typesupport_introspection_cpp
+[0.061s] [ 70%] Built target perception_pub__rosidl_typesupport_fastrtps_c
+[0.061s] [ 70%] Built target perception_pub__rosidl_typesupport_introspection_c
+[0.076s] [ 70%] Built target perception_pub
+[0.090s] [ 74%] Built target perception_pub__py
+[0.106s] [ 80%] Built target perception_pub__rosidl_generator_py
+[0.122s] [ 87%] Built target perception_pub__rosidl_typesupport_introspection_c__pyext
+[0.122s] [ 93%] Built target perception_pub__rosidl_typesupport_fastrtps_c__pyext
+[0.124s] [100%] Built target perception_pub__rosidl_typesupport_c__pyext
+[0.186s] running egg_info
+[0.187s] writing perception_pub.egg-info/PKG-INFO
+[0.187s] writing dependency_links to perception_pub.egg-info/dependency_links.txt
+[0.187s] writing top-level names to perception_pub.egg-info/top_level.txt
+[0.188s] reading manifest file 'perception_pub.egg-info/SOURCES.txt'
+[0.189s] writing manifest file 'perception_pub.egg-info/SOURCES.txt'
+[0.205s] [100%] Built target ament_cmake_python_build_perception_pub_egg
+[0.212s] Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+[0.221s] Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub
+[0.226s] -- Install configuration: ""
+[0.226s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/ament_index/resource_index/rosidl_interfaces/perception_pub
+[0.226s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/rosidl_generator_c__visibility_control.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__functions.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__functions.c
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__type_support.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__struct.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/perception_pub.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/library_path.sh
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/library_path.dsv
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_generator_c.so
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__rosidl_typesupport_fastrtps_c.h
+[0.227s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_fastrtps_c.so
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__type_support.c
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__rosidl_typesupport_introspection_c.h
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_introspection_c.so
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_c.so
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.228s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__builder.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__traits.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__struct.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__type_support.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/perception_pub.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__rosidl_typesupport_fastrtps_cpp.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/dds_fastrtps
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_fastrtps_cpp.so
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__rosidl_typesupport_introspection_cpp.hpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/include/perception_pub/perception_pub/msg/detail/perception_pub__type_support.cpp
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_introspection_cpp.so
+[0.229s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_typesupport_cpp.so
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/pythonpath.sh
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/pythonpath.dsv
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub-0.0.0-py3.10.egg-info
+[0.230s] -- Installing: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.230s] -- Installing: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub-0.0.0-py3.10.egg-info/PKG-INFO
+[0.230s] -- Installing: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub-0.0.0-py3.10.egg-info/top_level.txt
+[0.230s] -- Installing: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/_perception_pub_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.230s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/libperception_pub__rosidl_generator_py.so
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/_perception_pub_s.ep.rosidl_typesupport_introspection_c.c
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/msg
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/msg/_perception_pub.py
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/msg/_perception_pub_s.c
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/msg/__init__.py
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/__init__.py
+[0.231s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/_perception_pub_s.ep.rosidl_typesupport_c.c
+[0.250s] Listing '/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub'...
+[0.250s] Listing '/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/msg'...
+[0.252s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.253s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.253s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages/perception_pub/perception_pub_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.253s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/lib/libperception_pub__rosidl_generator_py.so
+[0.253s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/msg/PerceptionPub.idl
+[0.253s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/msg/PerceptionPub.msg
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/ament_index/resource_index/package_run_dependencies/perception_pub
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/ament_index/resource_index/parent_prefix_path/perception_pub
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/ament_prefix_path.sh
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/ament_prefix_path.dsv
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/path.sh
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/environment/path.dsv
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/local_setup.bash
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/local_setup.sh
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/local_setup.zsh
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/local_setup.dsv
+[0.254s] -- Installing: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.dsv
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/ament_index/resource_index/packages/perception_pub
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_generator_cExport.cmake
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_generator_cExport-noconfig.cmake
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_typesupport_fastrtps_cExport.cmake
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_introspection_cExport.cmake
+[0.254s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_cExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_cExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_generator_cppExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_introspection_cppExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_cppExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pub__rosidl_typesupport_cppExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_generator_pyExport.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/export_perception_pub__rosidl_generator_pyExport-noconfig.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/rosidl_cmake-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/ament_cmake_export_libraries-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/ament_cmake_export_targets-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.255s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.256s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pubConfig.cmake
+[0.256s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake/perception_pubConfig-version.cmake
+[0.256s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.xml
+[0.257s] Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub

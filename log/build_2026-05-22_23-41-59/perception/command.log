@@ -1,0 +1,6 @@
+Invoking command in '/home/tangsh/vtol_gudiance/build/perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tangsh/vtol_gudiance/src/perception -DCMAKE_INSTALL_PREFIX=/home/tangsh/vtol_gudiance/install/perception
+Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tangsh/vtol_gudiance/src/perception -DCMAKE_INSTALL_PREFIX=/home/tangsh/vtol_gudiance/install/perception
+Invoking command in '/home/tangsh/vtol_gudiance/build/perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+Invoking command in '/home/tangsh/vtol_gudiance/build/perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception
+Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception

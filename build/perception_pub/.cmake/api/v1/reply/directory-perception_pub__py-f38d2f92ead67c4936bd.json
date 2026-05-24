@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "perception_pub__py",
+		"source" : "/home/tangsh/vtol_gudiance/build/perception_pub/perception_pub__py"
+	}
+}

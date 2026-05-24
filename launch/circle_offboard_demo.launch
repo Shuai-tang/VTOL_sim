@@ -1,0 +1,34 @@
+from launch import LaunchDescription
+from launch.actions import IncludeLaunchDescription, TimerAction
+from launch_ros.actions import Node
+from launch_xml.launch_description_sources import XMLLaunchDescriptionSource
+
+
+def generate_launch_description():
+    return LaunchDescription([
+        IncludeLaunchDescription(
+            XMLLaunchDescriptionSource(
+                "/home/tangsh/vtol_gudiance/launch/dynamic_gudiance_world.launch"
+            )
+        ),
+        TimerAction(
+            period=10.0,
+            actions=[
+                Node(
+                    package="circle_offboard",
+                    executable="circle_offboard_node",
+                    name="circle_offboard",
+                    output="screen",
+                    parameters=[{
+                        "center_x": 0.0,
+                        "center_y": 0.0,
+                        "altitude": 10.0,
+                        "radius": 5.0,
+                        "angular_speed": 0.2,
+                        "publish_rate_hz": 20.0,
+                        "warmup_count": 100,
+                    }],
+                )
+            ],
+        ),
+    ])

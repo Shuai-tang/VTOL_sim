@@ -1,0 +1,6 @@
+Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tangsh/vtol_gudiance/src/flight_base -DCMAKE_INSTALL_PREFIX=/home/tangsh/vtol_gudiance/install/flight_base
+Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tangsh/vtol_gudiance/src/flight_base -DCMAKE_INSTALL_PREFIX=/home/tangsh/vtol_gudiance/install/flight_base
+Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
+Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
+Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/flight_base
+Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/flight_base

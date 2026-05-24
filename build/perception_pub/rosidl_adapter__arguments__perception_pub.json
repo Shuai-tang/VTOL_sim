@@ -1,0 +1,6 @@
+{
+  "package_name": "perception_pub",
+  "non_idl_tuples": [
+    "/home/tangsh/vtol_gudiance/msg/PerceptionPub:msg/PerceptionPub.msg"
+  ]
+}

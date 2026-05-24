@@ -1,0 +1,23 @@
+[ 50%] Building CXX object CMakeFiles/perception_node.dir/src/preception.cpp.o
+[100%] Linking CXX executable perception_node
+[100%] Built target perception_node
+-- Install configuration: ""
+-- Installing: /home/tangsh/vtol_gudiance/install/perception/lib/perception/perception_node
+-- Set runtime path of "/home/tangsh/vtol_gudiance/install/perception/lib/perception/perception_node" to ""
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/include
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/include/perception.h
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/package_run_dependencies/perception
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/parent_prefix_path/perception
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/path.sh
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/environment/path.dsv
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.bash
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.sh
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.zsh
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/local_setup.dsv
+-- Installing: /home/tangsh/vtol_gudiance/install/perception/share/perception/package.dsv
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/ament_index/resource_index/packages/perception
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/cmake/perceptionConfig.cmake
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/cmake/perceptionConfig-version.cmake
+-- Up-to-date: /home/tangsh/vtol_gudiance/install/perception/share/perception/package.xml

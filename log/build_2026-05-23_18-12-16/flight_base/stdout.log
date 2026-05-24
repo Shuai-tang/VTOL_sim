@@ -1,0 +1,3 @@
+Consolidate compiler generated dependencies of target flight_base
+[ 50%] Built target waypoint_publisher
+[ 75%] Building CXX object CMakeFiles/flight_base.dir/src/flightBase.cpp.o

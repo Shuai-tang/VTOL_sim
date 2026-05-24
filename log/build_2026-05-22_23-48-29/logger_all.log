@@ -1,0 +1,171 @@
+[0.051s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--base-paths', 'msg/PerceptionPub', 'src/perception', '--packages-up-to', 'perception']
+[0.051s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['msg/PerceptionPub', 'src/perception'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=['perception'], packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x761068f694e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x761068f686a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x761068f686a0>>)
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.129s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.129s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tangsh/vtol_gudiance/msg/PerceptionPub', '/home/tangsh/vtol_gudiance/src/perception'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(msg/PerceptionPub) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'msg/PerceptionPub' with type 'ros.ament_cmake' and name 'perception_pub'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/perception) by extension 'ros'
+[0.149s] DEBUG:colcon.colcon_core.package_identification:Package 'src/perception' with type 'ros.ament_cmake' and name 'perception'
+[0.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.158s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.158s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.159s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/tangsh/px4_ros_com_ros2/install
+[0.159s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 292 installed packages in /opt/ros/humble
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_target' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_clean_first' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'cmake_force_configure' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'ament_cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception_pub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.178s] DEBUG:colcon.colcon_core.verb:Building package 'perception_pub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tangsh/vtol_gudiance/build/perception_pub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tangsh/vtol_gudiance/install/perception_pub', 'merge_install': False, 'path': '/home/tangsh/vtol_gudiance/msg/PerceptionPub', 'symlink_install': False, 'test_result_base': None}
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_target' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_clean_cache' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_clean_first' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'cmake_force_configure' from command line to 'False'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'ament_cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'catkin_cmake_args' from command line to 'None'
+[0.178s] Level 5:colcon.colcon_core.verb:set package 'perception' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.178s] DEBUG:colcon.colcon_core.verb:Building package 'perception' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tangsh/vtol_gudiance/build/perception', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tangsh/vtol_gudiance/install/perception', 'merge_install': False, 'path': '/home/tangsh/vtol_gudiance/src/perception', 'symlink_install': False, 'test_result_base': None}
+[0.178s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.179s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.179s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tangsh/vtol_gudiance/msg/PerceptionPub' with build type 'ament_cmake'
+[0.179s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tangsh/vtol_gudiance/msg/PerceptionPub'
+[0.180s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.180s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.180s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+[0.373s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+[0.379s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub
+[0.414s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception_pub)
+[0.415s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub' for CMake module files
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub' for CMake config files
+[0.416s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pub', 'cmake_prefix_path')
+[0.417s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.ps1'
+[0.417s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.dsv'
+[0.417s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.sh'
+[0.418s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib'
+[0.418s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pub', 'ld_library_path_lib')
+[0.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.ps1'
+[0.418s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.dsv'
+[0.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.sh'
+[0.418s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/bin'
+[0.418s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib/pkgconfig/perception_pub.pc'
+[0.418s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib/python3.10/site-packages'
+[0.419s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/bin'
+[0.419s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.ps1'
+[0.419s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.dsv'
+[0.419s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.sh'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.bash'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.zsh'
+[0.420s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tangsh/vtol_gudiance/install/perception_pub/share/colcon-core/packages/perception_pub)
+[0.421s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception_pub)
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub' for CMake module files
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub' for CMake config files
+[0.421s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pub', 'cmake_prefix_path')
+[0.421s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.ps1'
+[0.421s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.dsv'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/cmake_prefix_path.sh'
+[0.422s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib'
+[0.422s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception_pub', 'ld_library_path_lib')
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.ps1'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.dsv'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/hook/ld_library_path_lib.sh'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/bin'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib/pkgconfig/perception_pub.pc'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/lib/python3.10/site-packages'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception_pub/bin'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.ps1'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.dsv'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.sh'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.bash'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/package.zsh'
+[0.424s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tangsh/vtol_gudiance/install/perception_pub/share/colcon-core/packages/perception_pub)
+[0.424s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tangsh/vtol_gudiance/src/perception' with build type 'ament_cmake'
+[0.424s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tangsh/vtol_gudiance/src/perception'
+[0.424s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.424s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tangsh/vtol_gudiance/build/perception': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+[0.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception -- -j32 -l32
+[0.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tangsh/vtol_gudiance/build/perception': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception
+[0.488s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception)
+[0.488s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception' for CMake module files
+[0.488s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tangsh/vtol_gudiance/build/perception' returned '0': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception
+[0.488s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception' for CMake config files
+[0.488s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception', 'cmake_prefix_path')
+[0.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.ps1'
+[0.489s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.dsv'
+[0.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.sh'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/bin'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib/pkgconfig/perception.pc'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib/python3.10/site-packages'
+[0.490s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/bin'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.ps1'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.dsv'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.sh'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.bash'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.zsh'
+[0.491s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tangsh/vtol_gudiance/install/perception/share/colcon-core/packages/perception)
+[0.491s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(perception)
+[0.491s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception' for CMake module files
+[0.491s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception' for CMake config files
+[0.491s] Level 1:colcon.colcon_core.shell:create_environment_hook('perception', 'cmake_prefix_path')
+[0.491s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.ps1'
+[0.492s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.dsv'
+[0.492s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tangsh/vtol_gudiance/install/perception/share/perception/hook/cmake_prefix_path.sh'
+[0.492s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib'
+[0.492s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/bin'
+[0.492s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib/pkgconfig/perception.pc'
+[0.492s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/lib/python3.10/site-packages'
+[0.492s] Level 1:colcon.colcon_core.environment:checking '/home/tangsh/vtol_gudiance/install/perception/bin'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.ps1'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.dsv'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.sh'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.bash'
+[0.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/tangsh/vtol_gudiance/install/perception/share/perception/package.zsh'
+[0.494s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tangsh/vtol_gudiance/install/perception/share/colcon-core/packages/perception)
+[0.494s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.494s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.494s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.494s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.497s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.497s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.497s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.503s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.503s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tangsh/vtol_gudiance/install/local_setup.ps1'
+[0.504s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tangsh/vtol_gudiance/install/_local_setup_util_ps1.py'
+[0.504s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tangsh/vtol_gudiance/install/setup.ps1'
+[0.505s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tangsh/vtol_gudiance/install/local_setup.sh'
+[0.505s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tangsh/vtol_gudiance/install/_local_setup_util_sh.py'
+[0.505s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tangsh/vtol_gudiance/install/setup.sh'
+[0.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tangsh/vtol_gudiance/install/local_setup.bash'
+[0.506s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tangsh/vtol_gudiance/install/setup.bash'
+[0.507s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tangsh/vtol_gudiance/install/local_setup.zsh'
+[0.507s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tangsh/vtol_gudiance/install/setup.zsh'

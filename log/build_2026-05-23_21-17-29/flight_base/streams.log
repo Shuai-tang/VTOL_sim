@@ -1,0 +1,47 @@
+[0.009s] Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
+[0.027s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.102s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.117s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.118s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.122s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.127s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.134s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.153s] -- Found mavros_msgs: 2.14.0 (/opt/ros/humble/share/mavros_msgs/cmake)
+[0.195s] -- Found perception_pub: 0.0.0 (/home/tangsh/vtol_gudiance/install/perception_pub/share/perception_pub/cmake)
+[0.201s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.210s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.210s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.288s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.365s] -- Configuring done
+[0.373s] -- Generating done
+[0.375s] -- Build files have been written to: /home/tangsh/vtol_gudiance/build/flight_base
+[0.400s] Consolidate compiler generated dependencies of target flight_base
+[0.411s] [100%] Built target flight_base
+[0.419s] Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '0': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
+[0.426s] Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/flight_base
+[0.432s] -- Install configuration: ""
+[0.432s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/lib/libflight_base.a
+[0.455s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/include
+[0.455s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/include/filghtBase.h
+[0.455s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/library_path.sh
+[0.455s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/library_path.dsv
+[0.455s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/package_run_dependencies/flight_base
+[0.455s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/parent_prefix_path/flight_base
+[0.456s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/ament_prefix_path.sh
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/ament_prefix_path.dsv
+[0.456s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/path.sh
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/path.dsv
+[0.456s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.bash
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.sh
+[0.456s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.zsh
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.dsv
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/package.dsv
+[0.456s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/packages/flight_base
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/export_flight_baseExport.cmake
+[0.456s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/export_flight_baseExport-noconfig.cmake
+[0.457s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/ament_cmake_export_targets-extras.cmake
+[0.457s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.457s] -- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/flight_baseConfig.cmake
+[0.457s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/flight_baseConfig-version.cmake
+[0.457s] -- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/package.xml
+[0.459s] Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '0': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/flight_base

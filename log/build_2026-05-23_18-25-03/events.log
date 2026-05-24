@@ -1,0 +1,149 @@
+[0.000000] (-) TimerEvent: {}
+[0.000132] (-) JobUnselected: {'identifier': 'perception'}
+[0.000156] (-) JobUnselected: {'identifier': 'perception_pub'}
+[0.000173] (flight_base) JobQueued: {'identifier': 'flight_base', 'dependencies': OrderedDict([('perception_pub', '/home/tangsh/vtol_gudiance/install/perception_pub')])}
+[0.000194] (flight_base) JobStarted: {'identifier': 'flight_base'}
+[0.007202] (flight_base) JobProgress: {'identifier': 'flight_base', 'progress': 'cmake'}
+[0.007598] (flight_base) JobProgress: {'identifier': 'flight_base', 'progress': 'build'}
+[0.007993] (flight_base) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tangsh/vtol_gudiance/build/flight_base', '--', '-j32', '-l32'], 'cwd': '/home/tangsh/vtol_gudiance/build/flight_base', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('ISAACSIM_PYTHON_EXE', '/home/tangsh/isaacsim/python.sh'), ('npm_config_devdir', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/node-gyp'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/tangsh'), ('CURSOR_EXTENSION_HOST_ROLE', 'agent-exec'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PUPPETEER_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/puppeteer'), ('HTTPS_PROXY', 'http://127.0.0.1:38035'), ('no_proxy', '127.0.0.1,::1,localhost'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'tangsh'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","messagesFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/e9ee1339915a927dfb2df4a836dd9c8337e17cc0/nls.messages.json","corruptMarkerFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","_cacheRoot":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_resolvedLanguagePackCoreLocation":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/e9ee1339915a927dfb2df4a836dd9c8337e17cc0","_corruptedFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"}'), ('CARGO_TARGET_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cargo-target'), ('CCACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/ccache'), ('all_proxy', 'http://127.0.0.1:38035'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CURSOR_RIPGREP_PATH', '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg'), ('PIP_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/pip'), ('NUGET_PACKAGES', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/nuget'), ('HOMEBREW_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/homebrew'), ('ISAACSIM_PATH', '/home/tangsh/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub/lib:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com/lib:/home/tangsh/px4_ros_com_ros2/install/px4_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SOCKS_PROXY', 'socks5://127.0.0.1:39579'), ('HOME', '/home/tangsh'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', '127.0.0.1,::1,localhost'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-5192f684-3.2.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CURSOR_ORIG_UID', '1000'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('CURSOR_WORKSPACE_LABEL', 'vtol_gudiance'), ('MANAGERPID', '3061'), ('SYSTEMD_EXEC_PID', '4004'), ('NO_COLOR', '1'), ('CONDA_PKGS_DIRS', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/conda'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/tangsh/anaconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4626'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COMPOSER_HOME', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/composer'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:38035'), ('COLCON_PREFIX_PATH', '/home/tangsh/px4_ros_com_ros2/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'tangsh'), ('FORCE_COLOR', '0'), ('ALL_PROXY', 'http://127.0.0.1:38035'), ('http_proxy', 'http://127.0.0.1:38035'), ('JOURNAL_STREAM', '8:22686'), ('BUN_INSTALL_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/bun'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CURSOR_LAYOUT', 'unifiedAgent'), ('GOMODCACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/go-mod'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tangsh'), ('CP_HOME_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cocoapods'), ('socks_proxy', 'socks5://127.0.0.1:39579'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SOCKS5_PROXY', 'socks5://127.0.0.1:39579'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('POETRY_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/poetry'), ('PATH', '/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/usr/share/cursor/resources/app/resources/helpers:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/opt/ros/humble/bin:/home/tangsh/anaconda3/condabin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/tangsh:@/tmp/.ICE-unix/3981,unix/tangsh:/tmp/.ICE-unix/3981'), ('YARN_CACHE_FOLDER', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/yarn'), ('INVOCATION_ID', 'ed494688085b42fcb3dc52f0d3290366'), ('UV_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/uv'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host (agent-exec) vtol_gudiance [1-4]'), ('PX4_GZ_VERSION', 'harmonic'), ('PLAYWRIGHT_BROWSERS_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/playwright'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('BUNDLE_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/bundle'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('NX_CACHE_DIRECTORY', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/nx'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('CYPRESS_CACHE_FOLDER', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cypress'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('PNPM_STORE_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/pnpm-store'), ('AMENT_PREFIX_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/tangsh/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('CURSOR_SANDBOX', 'native'), ('LC_NAME', 'zh_CN.UTF-8'), ('GOCACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/go-build'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_HTTP_PROXY', 'http://127.0.0.1:38035'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/tangsh/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GZ_VERSION', 'harmonic'), ('socks5_proxy', 'socks5://127.0.0.1:39579'), ('QT_IM_MODULE', 'ibus'), ('NPM_CONFIG_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/npm'), ('PWD', '/home/tangsh/vtol_gudiance/build/flight_base'), ('GRADLE_USER_HOME', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/gradle'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/tangsh/anaconda3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/tangsh/.config/Cursor/CachedData/e9ee1339915a927dfb2df4a836dd9c8337e17cc0'), ('CURSOR_ORIG_GID', '1000'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('GIT_HTTPS_PROXY', 'http://127.0.0.1:38035'), ('PYTHONPATH', '/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com/local/lib/python3.10/dist-packages:/home/tangsh/px4_ros_com_ros2/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:38035'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('TURBO_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/turbo'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('__CURSOR_SANDBOX_ENV_RESTORE', "builtin export HTTP_PROXY='http://127.0.0.1:38035'; builtin export HTTPS_PROXY='http://127.0.0.1:38035'; builtin export http_proxy='http://127.0.0.1:38035'; builtin export https_proxy='http://127.0.0.1:38035'; builtin export GIT_HTTP_PROXY='http://127.0.0.1:38035'; builtin export GIT_HTTPS_PROXY='http://127.0.0.1:38035'; builtin export SOCKS_PROXY='socks5://127.0.0.1:39579'; builtin export SOCKS5_PROXY='socks5://127.0.0.1:39579'; builtin export socks_proxy='socks5://127.0.0.1:39579'; builtin export socks5_proxy='socks5://127.0.0.1:39579'; builtin export ALL_PROXY='http://127.0.0.1:38035'; builtin export all_proxy='http://127.0.0.1:38035'; builtin export NO_PROXY='127.0.0.1,::1,localhost'; builtin export no_proxy='127.0.0.1,::1,localhost'"), ('_ZO_DOCTOR', '0'), ('GEM_SPEC_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/gem-specs'), ('CURSOR_SANDBOX_LANDLOCK_STATUS', 'fully_enforced'), ('CMAKE_PREFIX_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble'), ('VSCODE_PID', '4626')]), 'shell': False}
+[0.045367] (flight_base) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target flight_base\n'}
+[0.052309] (flight_base) StdoutLine: {'line': b'[ 50%] Built target waypoint_publisher\n'}
+[0.057120] (flight_base) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/flight_base.dir/src/flightBase.cpp.o\n'}
+[0.099371] (-) TimerEvent: {}
+[0.199476] (-) TimerEvent: {}
+[0.299600] (-) TimerEvent: {}
+[0.399735] (-) TimerEvent: {}
+[0.499846] (-) TimerEvent: {}
+[0.599940] (-) TimerEvent: {}
+[0.700035] (-) TimerEvent: {}
+[0.800157] (-) TimerEvent: {}
+[0.900303] (-) TimerEvent: {}
+[1.000424] (-) TimerEvent: {}
+[1.100542] (-) TimerEvent: {}
+[1.200643] (-) TimerEvent: {}
+[1.300740] (-) TimerEvent: {}
+[1.400836] (-) TimerEvent: {}
+[1.500945] (-) TimerEvent: {}
+[1.601063] (-) TimerEvent: {}
+[1.701186] (-) TimerEvent: {}
+[1.801293] (-) TimerEvent: {}
+[1.901393] (-) TimerEvent: {}
+[2.001525] (-) TimerEvent: {}
+[2.101699] (-) TimerEvent: {}
+[2.201871] (-) TimerEvent: {}
+[2.302038] (-) TimerEvent: {}
+[2.402191] (-) TimerEvent: {}
+[2.502352] (-) TimerEvent: {}
+[2.602524] (-) TimerEvent: {}
+[2.702707] (-) TimerEvent: {}
+[2.802879] (-) TimerEvent: {}
+[2.903054] (-) TimerEvent: {}
+[3.003219] (-) TimerEvent: {}
+[3.103350] (-) TimerEvent: {}
+[3.203509] (-) TimerEvent: {}
+[3.303679] (-) TimerEvent: {}
+[3.403815] (-) TimerEvent: {}
+[3.503917] (-) TimerEvent: {}
+[3.604020] (-) TimerEvent: {}
+[3.704123] (-) TimerEvent: {}
+[3.804230] (-) TimerEvent: {}
+[3.904372] (-) TimerEvent: {}
+[4.004517] (-) TimerEvent: {}
+[4.104680] (-) TimerEvent: {}
+[4.204818] (-) TimerEvent: {}
+[4.304940] (-) TimerEvent: {}
+[4.405092] (-) TimerEvent: {}
+[4.505239] (-) TimerEvent: {}
+[4.605373] (-) TimerEvent: {}
+[4.705489] (-) TimerEvent: {}
+[4.805626] (-) TimerEvent: {}
+[4.905757] (-) TimerEvent: {}
+[5.005888] (-) TimerEvent: {}
+[5.106019] (-) TimerEvent: {}
+[5.206136] (-) TimerEvent: {}
+[5.306246] (-) TimerEvent: {}
+[5.406372] (-) TimerEvent: {}
+[5.506509] (-) TimerEvent: {}
+[5.606663] (-) TimerEvent: {}
+[5.706821] (-) TimerEvent: {}
+[5.806990] (-) TimerEvent: {}
+[5.907157] (-) TimerEvent: {}
+[6.007339] (-) TimerEvent: {}
+[6.107516] (-) TimerEvent: {}
+[6.207701] (-) TimerEvent: {}
+[6.307889] (-) TimerEvent: {}
+[6.408059] (-) TimerEvent: {}
+[6.508229] (-) TimerEvent: {}
+[6.608410] (-) TimerEvent: {}
+[6.708620] (-) TimerEvent: {}
+[6.808797] (-) TimerEvent: {}
+[6.908940] (-) TimerEvent: {}
+[7.009061] (-) TimerEvent: {}
+[7.109200] (-) TimerEvent: {}
+[7.209348] (-) TimerEvent: {}
+[7.309509] (-) TimerEvent: {}
+[7.409671] (-) TimerEvent: {}
+[7.509847] (-) TimerEvent: {}
+[7.610016] (-) TimerEvent: {}
+[7.710188] (-) TimerEvent: {}
+[7.810410] (-) TimerEvent: {}
+[7.910654] (-) TimerEvent: {}
+[8.010872] (-) TimerEvent: {}
+[8.111101] (-) TimerEvent: {}
+[8.211281] (-) TimerEvent: {}
+[8.311440] (-) TimerEvent: {}
+[8.411624] (-) TimerEvent: {}
+[8.511791] (-) TimerEvent: {}
+[8.611947] (-) TimerEvent: {}
+[8.712071] (-) TimerEvent: {}
+[8.812199] (-) TimerEvent: {}
+[8.912341] (-) TimerEvent: {}
+[9.012467] (-) TimerEvent: {}
+[9.112574] (-) TimerEvent: {}
+[9.212668] (-) TimerEvent: {}
+[9.312772] (-) TimerEvent: {}
+[9.412875] (-) TimerEvent: {}
+[9.512985] (-) TimerEvent: {}
+[9.613093] (-) TimerEvent: {}
+[9.713200] (-) TimerEvent: {}
+[9.813296] (-) TimerEvent: {}
+[9.913408] (-) TimerEvent: {}
+[10.013486] (-) TimerEvent: {}
+[10.113625] (-) TimerEvent: {}
+[10.213772] (-) TimerEvent: {}
+[10.313925] (-) TimerEvent: {}
+[10.414078] (-) TimerEvent: {}
+[10.449937] (flight_base) StdoutLine: {'line': b'[100%] Linking CXX static library libflight_base.a\n'}
+[10.514153] (-) TimerEvent: {}
+[10.614285] (-) TimerEvent: {}
+[10.714447] (-) TimerEvent: {}
+[10.759922] (flight_base) StdoutLine: {'line': b'[100%] Built target flight_base\n'}
+[10.767771] (flight_base) CommandEnded: {'returncode': 0}
+[10.768272] (flight_base) JobProgress: {'identifier': 'flight_base', 'progress': 'install'}
+[10.774146] (flight_base) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tangsh/vtol_gudiance/build/flight_base'], 'cwd': '/home/tangsh/vtol_gudiance/build/flight_base', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('ISAACSIM_PYTHON_EXE', '/home/tangsh/isaacsim/python.sh'), ('npm_config_devdir', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/node-gyp'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/tangsh'), ('CURSOR_EXTENSION_HOST_ROLE', 'agent-exec'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PUPPETEER_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/puppeteer'), ('HTTPS_PROXY', 'http://127.0.0.1:38035'), ('no_proxy', '127.0.0.1,::1,localhost'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'tangsh'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","messagesFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/e9ee1339915a927dfb2df4a836dd9c8337e17cc0/nls.messages.json","corruptMarkerFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","_cacheRoot":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_resolvedLanguagePackCoreLocation":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/e9ee1339915a927dfb2df4a836dd9c8337e17cc0","_corruptedFile":"/home/tangsh/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"}'), ('CARGO_TARGET_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cargo-target'), ('CCACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/ccache'), ('all_proxy', 'http://127.0.0.1:38035'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('CURSOR_RIPGREP_PATH', '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg'), ('PIP_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/pip'), ('NUGET_PACKAGES', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/nuget'), ('HOMEBREW_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/homebrew'), ('ISAACSIM_PATH', '/home/tangsh/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub/lib:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com/lib:/home/tangsh/px4_ros_com_ros2/install/px4_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SOCKS_PROXY', 'socks5://127.0.0.1:39579'), ('HOME', '/home/tangsh'), ('CHROME_DESKTOP', 'cursor.desktop'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', '127.0.0.1,::1,localhost'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-5192f684-3.2.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CURSOR_ORIG_UID', '1000'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('CURSOR_WORKSPACE_LABEL', 'vtol_gudiance'), ('MANAGERPID', '3061'), ('SYSTEMD_EXEC_PID', '4004'), ('NO_COLOR', '1'), ('CONDA_PKGS_DIRS', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/conda'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/tangsh/anaconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4626'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COMPOSER_HOME', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/composer'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:38035'), ('COLCON_PREFIX_PATH', '/home/tangsh/px4_ros_com_ros2/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'tangsh'), ('FORCE_COLOR', '0'), ('ALL_PROXY', 'http://127.0.0.1:38035'), ('http_proxy', 'http://127.0.0.1:38035'), ('JOURNAL_STREAM', '8:22686'), ('BUN_INSTALL_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/bun'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CURSOR_LAYOUT', 'unifiedAgent'), ('GOMODCACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/go-mod'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tangsh'), ('CP_HOME_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cocoapods'), ('socks_proxy', 'socks5://127.0.0.1:39579'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SOCKS5_PROXY', 'socks5://127.0.0.1:39579'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('POETRY_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/poetry'), ('PATH', '/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/usr/share/cursor/resources/app/resources/helpers:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/opt/ros/humble/bin:/home/tangsh/anaconda3/condabin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/tangsh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/tangsh:@/tmp/.ICE-unix/3981,unix/tangsh:/tmp/.ICE-unix/3981'), ('YARN_CACHE_FOLDER', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/yarn'), ('INVOCATION_ID', 'ed494688085b42fcb3dc52f0d3290366'), ('UV_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/uv'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host (agent-exec) vtol_gudiance [1-4]'), ('PX4_GZ_VERSION', 'harmonic'), ('PLAYWRIGHT_BROWSERS_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/playwright'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('BUNDLE_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/bundle'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('NX_CACHE_DIRECTORY', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/nx'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('CYPRESS_CACHE_FOLDER', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/cypress'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('PNPM_STORE_PATH', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/pnpm-store'), ('AMENT_PREFIX_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/tangsh/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('CURSOR_SANDBOX', 'native'), ('LC_NAME', 'zh_CN.UTF-8'), ('GOCACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/go-build'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_HTTP_PROXY', 'http://127.0.0.1:38035'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/tangsh/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GZ_VERSION', 'harmonic'), ('socks5_proxy', 'socks5://127.0.0.1:39579'), ('QT_IM_MODULE', 'ibus'), ('NPM_CONFIG_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/npm'), ('PWD', '/home/tangsh/vtol_gudiance/build/flight_base'), ('GRADLE_USER_HOME', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/gradle'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/tangsh/anaconda3/bin/conda'), ('VSCODE_CODE_CACHE_PATH', '/home/tangsh/.config/Cursor/CachedData/e9ee1339915a927dfb2df4a836dd9c8337e17cc0'), ('CURSOR_ORIG_GID', '1000'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('GIT_HTTPS_PROXY', 'http://127.0.0.1:38035'), ('PYTHONPATH', '/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com/local/lib/python3.10/dist-packages:/home/tangsh/px4_ros_com_ros2/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:38035'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('TURBO_CACHE_DIR', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/turbo'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('__CURSOR_SANDBOX_ENV_RESTORE', "builtin export HTTP_PROXY='http://127.0.0.1:38035'; builtin export HTTPS_PROXY='http://127.0.0.1:38035'; builtin export http_proxy='http://127.0.0.1:38035'; builtin export https_proxy='http://127.0.0.1:38035'; builtin export GIT_HTTP_PROXY='http://127.0.0.1:38035'; builtin export GIT_HTTPS_PROXY='http://127.0.0.1:38035'; builtin export SOCKS_PROXY='socks5://127.0.0.1:39579'; builtin export SOCKS5_PROXY='socks5://127.0.0.1:39579'; builtin export socks_proxy='socks5://127.0.0.1:39579'; builtin export socks5_proxy='socks5://127.0.0.1:39579'; builtin export ALL_PROXY='http://127.0.0.1:38035'; builtin export all_proxy='http://127.0.0.1:38035'; builtin export NO_PROXY='127.0.0.1,::1,localhost'; builtin export no_proxy='127.0.0.1,::1,localhost'"), ('_ZO_DOCTOR', '0'), ('GEM_SPEC_CACHE', '/tmp/cursor-sandbox-cache/9cd5c95627baca1cff2a38b7de0c7e75/gem-specs'), ('CURSOR_SANDBOX_LANDLOCK_STATUS', 'fully_enforced'), ('CMAKE_PREFIX_PATH', '/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble'), ('VSCODE_PID', '4626')]), 'shell': False}
+[10.779419] (flight_base) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.779647] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/lib/flight_base/waypoint_publisher\n'}
+[10.779808] (flight_base) StdoutLine: {'line': b'-- Installing: /home/tangsh/vtol_gudiance/install/flight_base/lib/flight_base/libflight_base.a\n'}
+[10.806585] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/include\n'}
+[10.806747] (flight_base) StdoutLine: {'line': b'-- Installing: /home/tangsh/vtol_gudiance/install/flight_base/include/filghtBase.h\n'}
+[10.806812] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/launch\n'}
+[10.806906] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/launch/waypoint_publisher.launch\n'}
+[10.806999] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/package_run_dependencies/flight_base\n'}
+[10.807107] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/parent_prefix_path/flight_base\n'}
+[10.807140] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/ament_prefix_path.sh\n'}
+[10.807170] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/ament_prefix_path.dsv\n'}
+[10.807199] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/path.sh\n'}
+[10.807269] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/environment/path.dsv\n'}
+[10.807357] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.bash\n'}
+[10.807425] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.sh\n'}
+[10.807460] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.zsh\n'}
+[10.807495] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/local_setup.dsv\n'}
+[10.807523] (flight_base) StdoutLine: {'line': b'-- Installing: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/package.dsv\n'}
+[10.807559] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/ament_index/resource_index/packages/flight_base\n'}
+[10.807598] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/flight_baseConfig.cmake\n'}
+[10.807628] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/cmake/flight_baseConfig-version.cmake\n'}
+[10.807656] (flight_base) StdoutLine: {'line': b'-- Up-to-date: /home/tangsh/vtol_gudiance/install/flight_base/share/flight_base/package.xml\n'}
+[10.808999] (flight_base) CommandEnded: {'returncode': 0}
+[10.814532] (-) TimerEvent: {}
+[10.818500] (flight_base) JobEnded: {'identifier': 'flight_base', 'rc': 0}
+[10.818856] (-) EventReactorShutdown: {}

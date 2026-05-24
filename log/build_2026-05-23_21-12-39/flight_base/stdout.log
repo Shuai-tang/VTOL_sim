@@ -1,0 +1,5 @@
+Consolidate compiler generated dependencies of target flight_base
+[ 25%] Building CXX object CMakeFiles/waypoint_publisher.dir/src/waypoint_publisher.cpp.o
+[ 50%] Building CXX object CMakeFiles/flight_base.dir/src/flightBase.cpp.o
+[ 75%] Linking CXX static library libflight_base.a
+[ 75%] Built target flight_base

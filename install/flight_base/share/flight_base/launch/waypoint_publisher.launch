@@ -1,0 +1,15 @@
+<launch>
+  <node
+    pkg="flight_base"
+    exec="waypoint_publisher"
+    name="waypoint_publisher"
+    output="screen">
+    <param name="topic" value="/mavros/setpoint_position/local" />
+    <param name="frame_id" value="map" />
+    <param name="x" value="0.0" />
+    <param name="y" value="0.0" />
+    <param name="z" value="10.0" />
+    <param name="yaw" value="0.0" />
+    <param name="publish_rate_hz" value="20.0" />
+  </node>
+</launch>

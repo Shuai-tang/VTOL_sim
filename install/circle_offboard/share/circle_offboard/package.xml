@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>circle_offboard</name>
+  <version>0.0.0</version>
+  <description>Circle offboard flight node based on flight_base.</description>
+  <maintainer email="tangsh@example.com">tangsh</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>flight_base</depend>
+  <depend>rclcpp</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

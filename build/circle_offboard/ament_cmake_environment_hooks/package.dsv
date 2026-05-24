@@ -1,0 +1,4 @@
+source;share/circle_offboard/local_setup.bash
+source;share/circle_offboard/local_setup.dsv
+source;share/circle_offboard/local_setup.sh
+source;share/circle_offboard/local_setup.zsh

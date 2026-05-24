@@ -1,0 +1,4 @@
+Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/perception_pub -- -j32 -l32
+Invoking command in '/home/tangsh/vtol_gudiance/build/perception_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub
+Invoked command in '/home/tangsh/vtol_gudiance/build/perception_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tangsh/vtol_gudiance/build/perception_pub

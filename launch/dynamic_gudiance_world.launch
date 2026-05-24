@@ -1,0 +1,14 @@
+<launch>
+  <include file="/home/tangsh/vtol_gudiance/sim_world/launch/world_dynamic_gudiance.launch" />
+
+  <node
+    pkg="perception"
+    exec="perception_node"
+    name="perception"
+    output="screen">
+    <param name="world_name" value="world_dynamic_gudiance" />
+    <param name="camera_entity" value="px4_quadtailsitter_front_cam::front_camera_link" />
+    <param name="target_entity" value="guidance_target" />
+    <param name="publish_rate_hz" value="50.0" />
+  </node>
+</launch>

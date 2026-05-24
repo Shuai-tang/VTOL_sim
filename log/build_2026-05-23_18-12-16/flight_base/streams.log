@@ -1,0 +1,42 @@
+[0.009s] Invoking command in '/home/tangsh/vtol_gudiance/build/flight_base': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
+[0.044s] Consolidate compiler generated dependencies of target flight_base
+[0.050s] [ 50%] Built target waypoint_publisher
+[0.054s] [ 75%] Building CXX object CMakeFiles/flight_base.dir/src/flightBase.cpp.o
+[1.466s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp: In member function ‘void FlightBase::registerPub()’:
+[1.466s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:19:11: error: ‘class FlightBase’ has no member named ‘state_pub_’; did you mean ‘state_sub_’?
+[1.467s]    19 |     this->state_pub_ = this->create_publisher<mavros_msgs::msg::State>(this->ns_ + "/state", 10);
+[1.467s]       |           ^~~~~~~~~~
+[1.467s]       |           state_sub_
+[1.467s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:22:11: error: ‘class FlightBase’ has no member named ‘perception_pub_’; did you mean ‘perception_sub_’?
+[1.467s]    22 |     this->perception_pub_ = this->create_publisher<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10);
+[1.467s]       |           ^~~~~~~~~~~~~~~
+[1.467s]       |           perception_sub_
+[1.468s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp: In member function ‘void FlightBase::registerCallback()’:
+[1.468s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:27:145: error: ‘perceptionCallback’ is not a member of ‘FlightBase’
+[1.468s]    27 |     this->perception_sub_ = this->create_subscription<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10, std::bind(&FlightBase::perceptionCallback, this, _1));
+[1.468s]       |                                                                                                                                                 ^~~~~~~~~~~~~~~~~~
+[1.469s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:27:171: error: ‘_1’ was not declared in this scope; did you mean ‘std::placeholders::_1’?
+[1.469s]    27 |     this->perception_sub_ = this->create_subscription<perception_pub::msg::PerceptionPub>(this->ns_ + "/perception", 10, std::bind(&FlightBase::perceptionCallback, this, _1));
+[1.469s]       |                                                                                                                                                                           ^~
+[1.469s]       |                                                                                                                                                                           std::placeholders::_1
+[1.469s] In file included from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+[1.469s]                  from /usr/include/c++/11/algorithm:74,
+[1.469s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18,
+[1.469s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[1.469s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+[1.469s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[1.469s]                  from /home/tangsh/vtol_gudiance/src/flight_base/src/../include/filghtBase.h:4,
+[1.469s]                  from /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:1:
+[1.469s] /usr/include/c++/11/functional:225:34: note: ‘std::placeholders::_1’ declared here
+[1.469s]   225 |     extern const _Placeholder<1> _1;
+[1.469s]       |                                  ^~
+[1.470s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:28:150: error: ‘localPositionCallback’ is not a member of ‘FlightBase’
+[1.470s]    28 |     this->local_position_sub_ = this->create_subscription<geometry_msgs::msg::PoseStamped>(this->ns_ + "/local_position", 10, std::bind(&FlightBase::localPositionCallback, this, _1));
+[1.470s]       |                                                                                                                                                      ^~~~~~~~~~~~~~~~~~~~~
+[1.470s] /home/tangsh/vtol_gudiance/src/flight_base/src/flightBase.cpp:29:124: error: ‘stateCallback’ is not a member of ‘FlightBase’
+[1.470s]    29 |     this->state_sub_ = this->create_subscription<mavros_msgs::msg::State>(this->ns_ + "/state", 10, std::bind(&FlightBase::stateCallback, this, _1));
+[1.470s]       |                                                                                                                            ^~~~~~~~~~~~~
+[1.907s] gmake[2]: *** [CMakeFiles/flight_base.dir/build.make:76：CMakeFiles/flight_base.dir/src/flightBase.cpp.o] 错误 1
+[1.907s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/flight_base.dir/all] 错误 2
+[1.907s] gmake: *** [Makefile:146：all] 错误 2
+[1.909s] Invoked command in '/home/tangsh/vtol_gudiance/build/flight_base' returned '2': AMENT_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tangsh/vtol_gudiance/install/perception_pub:/home/tangsh/px4_ros_com_ros2/install/px4_ros_com:/home/tangsh/px4_ros_com_ros2/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/tangsh/vtol_gudiance/install/perception_pub/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tangsh/vtol_gudiance/install/perception_pub/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tangsh/vtol_gudiance/build/flight_base -- -j32 -l32
